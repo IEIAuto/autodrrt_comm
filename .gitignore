@@ -1,12 +1,19 @@
-# Build & runtime artifacts
+# Build & runtime outputs
 build/
 install/
 log/
+
+# Prebuilt Community SDK binaries (distributed via GitHub Releases)
+sdk/prebuilt/*.so*
+sdk/prebuilt/autodrrt_comm_cleanup
+
+# C/C++ & Python caches
 __pycache__/
 *.py[cod]
 *.o
-*.so
 *.a
+
+# Editor & OS metadata
 .vscode/
 .idea/
 *.swp

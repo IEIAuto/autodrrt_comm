@@ -1,0 +1,27 @@
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+Copyright (c) 2026 AutoDRRT Contributors
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Scope Notice:
+This Apache-2.0 license applies to all source code in this repository,
+including public SDK headers (sdk/include/), ROS 2 examples (examples/),
+diagnostics monitor (tools/autodrrt_comm_monitor/), bag recorder/player
+(tools/autodrrt_comm_bag/), benchmark suites (benchmarks/), and Dockerfiles.
+
+Prebuilt runtime binaries (libautodrrt_comm.so, libautodrrt_comm_heaphook.so,
+and autodrrt_comm_cleanup) distributed via GitHub Releases are governed
+separately by LICENSE-SDK.

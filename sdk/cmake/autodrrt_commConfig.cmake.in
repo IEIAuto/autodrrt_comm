@@ -1,0 +1,14 @@
+@PACKAGE_INIT@
+if(NOT TARGET autodrrt_comm::autodrrt_comm)
+  add_library(autodrrt_comm::heaphook SHARED IMPORTED)
+  set_target_properties(autodrrt_comm::heaphook PROPERTIES
+    IMPORTED_LOCATION "${PACKAGE_PREFIX_DIR}/lib/libautodrrt_comm_heaphook.so")
+  add_library(autodrrt_comm::autodrrt_comm SHARED IMPORTED)
+  set_target_properties(autodrrt_comm::autodrrt_comm PROPERTIES
+    IMPORTED_LOCATION "${PACKAGE_PREFIX_DIR}/lib/libautodrrt_comm.so"
+    INTERFACE_INCLUDE_DIRECTORIES "${PACKAGE_PREFIX_DIR}/include"
+    INTERFACE_LINK_LIBRARIES "autodrrt_comm::heaphook;pthread;rt;dl")
+endif()
+set(autodrrt_comm_INCLUDE_DIRS "${PACKAGE_PREFIX_DIR}/include")
+set(autodrrt_comm_LIBRARIES autodrrt_comm::autodrrt_comm)
+check_required_components(autodrrt_comm)

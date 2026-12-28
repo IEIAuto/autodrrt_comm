@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>autodrrt_comm</name>
+  <version>0.5.0</version>
+  <description>
+    Cross-process true zero-copy publish/subscribe memory system for ROS 2.
+    Combines Apollo CyberRT Arena principles (per-topic shm block pool,
+    globally consistent virtual addresses, atomic seq/pending/readers block
+    lifecycle) with an Agnocast-style malloc borrow window, fully in user
+    space (no kernel module required).
+    This repository is the core library + functional tests + usage samples;
+    the benchmark/evaluation suite lives separately.
+  </description>
+  <maintainer email="orin@example.com">orin</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <exec_depend>python3</exec_depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
