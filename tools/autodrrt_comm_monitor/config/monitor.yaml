@@ -1,0 +1,10 @@
+autodrrt_comm_monitor:
+  ros__parameters:
+    comm_namespace: ""
+    shm_directory: /dev/shm
+    period_sec: 1.0
+    max_topics: 256
+    blocked_after_sec: 3.0
+    idle_after_sec: 0.0
+    expected_topics: []
+    diagnostic_topic: /autodrrt_comm/diagnostics

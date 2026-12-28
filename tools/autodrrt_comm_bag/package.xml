@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>autodrrt_comm_bag</name>
+  <version>0.1.0</version>
+  <description>Independent typed autodrrt_comm recorder and player using standard rosbag2 storage.</description>
+  <maintainer email="orin@example.com">orin</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend version_gte="0.4.1">autodrrt_comm</depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>rosbag2_cpp</depend>
+  <depend>rosbag2_storage</depend>
+  <exec_depend>rosbag2_storage_default_plugins</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

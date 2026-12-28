@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>autodrrt_comm_monitor</name>
+  <version>0.3.0</version>
+  <description>Read-only V3 pool and process diagnostics; does not consume business messages.</description>
+  <maintainer email="orin@example.com">orin</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend version_gte="0.5.0">autodrrt_comm</depend>
+  <depend>rclcpp</depend>
+  <depend>diagnostic_msgs</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

@@ -1,0 +1,36 @@
+AutoDRRT_comm Community Edition Binary SDK License
+
+Copyright (c) 2026 AutoDRRT / IEIT. All rights reserved.
+
+1. Scope
+This license governs the prebuilt runtime binaries distributed with AutoDRRT_comm
+Community Edition ("Community Binaries"), including libautodrrt_comm.so*,
+libautodrrt_comm_heaphook.so*, and autodrrt_comm_cleanup.
+
+2. Permitted Use
+You are granted a free, non-exclusive, non-transferable license to download,
+install, link against, and execute the Community Binaries for:
+  - Technical evaluation, benchmarking, and proof-of-concept testing;
+  - Academic research, education, and personal non-commercial robotics projects.
+
+3. Community Edition Technical Boundary
+The Community Binaries deliver full zero-copy shared-memory performance and
+support at most one (1) active topic at a time per user ID across the host.
+
+4. Restrictions
+You may NOT:
+  - Reverse engineer, decompile, disassemble, or attempt to bypass the single
+    active topic limit of the Community Binaries;
+  - Deploy the Community Binaries in commercial production systems or
+    redistribute them as part of a commercial product without a separate
+    commercial license agreement.
+
+5. Commercial Licensing
+For multi-topic production deployments, cross-platform customization
+(e.g., RK3588, NVIDIA Jetson Orin, Horizon/x86, custom GLIBC/kernels),
+DDS hybrid transport, GPU zero-copy extensions, or enterprise SLA support,
+please contact the AutoDRRT team via GitHub Issues or commercial channels.
+
+6. Disclaimer
+THE COMMUNITY BINARIES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED.
