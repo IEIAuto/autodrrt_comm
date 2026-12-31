@@ -1,5 +1,7 @@
 # AutoDRRT_comm (Community Edition)
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 **Cross-process true zero-copy shared-memory pub/sub middleware for ROS 2, Fast DDS, and Cyclone DDS — pure user space, zero kernel modules required.**
 
 AutoDRRT_comm enables C++, ROS 2, and DDS processes on the same host to exchange dynamically sized messages (`std::vector`, `std::string`, `sensor_msgs::msg::Image`, `PointCloud2`, `LaserScan`, etc.) with **no payload serialization and no payload copying**, while maintaining automatic crash recovery and leak-free lifecycle management.
