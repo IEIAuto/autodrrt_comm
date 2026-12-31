@@ -1,5 +1,7 @@
 # AutoDRRT_comm (Community Edition)
 
+This repository is a sub-repository of [AutoDRRT](https://github.com/IEIAuto/AutoDRRT).
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 **Cross-process true zero-copy shared-memory pub/sub middleware for ROS 2, Fast DDS, and Cyclone DDS — pure user space, zero kernel modules required.**

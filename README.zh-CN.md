@@ -1,5 +1,7 @@
 # AutoDRRT_comm（社区版）
 
+本仓库为 [AutoDRRT](https://github.com/IEIAuto/AutoDRRT) 的子仓库。
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 **面向 ROS 2、Fast DDS 与 Cyclone DDS 的跨进程纯用户态真零拷贝共享内存发布/订阅中间件——无需自定义内核模块。**
